@@ -1,0 +1,1 @@
+[Please check the DevGuidelines repository](https://github.com/Puzzlout/DevGuidelines)
